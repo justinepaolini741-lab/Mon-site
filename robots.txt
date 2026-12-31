@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paoliniproductions.fr/sitemap.xml
