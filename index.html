@@ -395,7 +395,7 @@
       <div class="contact-infos">
         <h2>Parlons de votre soirée</h2>
         <p>Quelques infos suffisent pour un premier devis. Réponse sous 24 h.</p>
-        <p>Vous préférez écrire directement ?<br><a href="mailto:paolini.comedy@gmail.com">paolini.comedy@gmail.com</a></p>
+        <p>Vous préférez écrire directement ?<br><a href="mailto:justine@paoliniproductions.fr">justine@paoliniproductions.fr</a></p>
       </div>
       <form id="formulaire" novalidate>
         <div class="champ">
@@ -546,7 +546,7 @@
     <span>©<span id="annee"></span> Paolini Productions</span>
     <nav aria-label="Liens du pied de page">
       <a href="#avis">Laisser un avis</a>
-      <a href="mailto:paolini.comedy@gmail.com">E-mail</a>
+      <a href="mailto:justine@paoliniproductions.fr">E-mail</a>
       <a href="https://www.instagram.com/justinepaolini/" target="_blank" rel="noopener">Instagram</a>
       <a href="mentions-legales.html">Mentions légales</a>
     </nav>
@@ -580,7 +580,7 @@
     const accord = fa.accord.checked ? 'Oui' : 'Non';
     const sujet = `Avis – ${nom}`;
     const corps = `Nom : ${nom}\nFonction / structure : ${fa.role.value}\nÉvénement : ${fa.evenement.value}\nAccord pour publication : ${accord}\n\n${texte}`;
-    window.location.href = `mailto:paolini.comedy@gmail.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+    window.location.href = `mailto:justine@paoliniproductions.fr?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
     sa.textContent = 'Votre messagerie s’ouvre avec votre avis. Merci !';
   });
 
@@ -615,7 +615,7 @@
     }
     const sujet = `Demande de devis – ${form.type.value} – ${nom}`;
     const corps = `Nom / entreprise : ${nom}\nE-mail : ${email}\nType d'événement : ${form.type.value}\nDate et lieu : ${form.quand.value}\n\n${form.details.value}`;
-    window.location.href = `mailto:paolini.comedy@gmail.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+    window.location.href = `mailto:justine@paoliniproductions.fr?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
     statut.textContent = 'Votre messagerie s’ouvre avec la demande pré-remplie.';
   });
 </script>
